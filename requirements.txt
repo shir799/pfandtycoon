@@ -1,0 +1,10 @@
+# Pfandtycoon Requirements
+# Python 3.7+
+
+# Core dependencies
+pygame>=2.0.0
+packaging>=20.0  # Für Version-Vergleiche im Save-System
+
+# Optional (für zukünftige Features)
+# pillow>=9.0.0  # Für erweiterte Bild-Features
+# pygame-gui>=0.6.0  # Alternative GUI-Library als Referenz

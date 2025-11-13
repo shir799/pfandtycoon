@@ -1,0 +1,393 @@
+{
+  "game_info": {
+    "titel": "Pfandtycoon: Ein Leben in Flaschen",
+    "version": "1.0",
+    "themen": ["Obdachlosigkeit", "Familie", "Hoffnung", "Gesellschaftskritik", "Menschlichkeit"]
+  },
+
+  "character_thoughts": {
+    "verzweifelt": [
+      "Wie bin ich hier gelandet? Noch vor Monaten hatte ich alles...",
+      "Die Blicke der Menschen treffen härter als die Kälte der Nacht.",
+      "Sophie's Gesicht verfolgt mich. Die Enttäuschung in ihren Augen.",
+      "Jeden Morgen wache ich auf und hoffe, es war nur ein Albtraum.",
+      "25 Cent für eine Flasche. Das ist alles, was ich noch wert bin."
+    ],
+    "hoffnungslos": [
+      "Es wird nie besser werden, oder?",
+      "Die Straße nimmt und nimmt. Sie gibt nie zurück.",
+      "Ich erinnere mich kaum noch daran, wie Hoffnung sich anfühlt.",
+      "Vielleicht ist das hier mein Leben jetzt. Für immer.",
+      "Die Zukunft ist ein schwarzes Loch. Ich sehe nichts mehr."
+    ],
+    "niedergeschlagen": [
+      "Ein weiterer Tag. Ein weiterer Kampf.",
+      "Die Routine des Überlebens wird zur Normalität. Ist das gut?",
+      "Ich gewöhne mich daran, unsichtbar zu sein.",
+      "Kleine Erfolge. Mehr Flaschen heute. Das muss reichen.",
+      "Wenigstens lebe ich noch. Das ist... etwas."
+    ],
+    "neutral": [
+      "Die Straße hat ihre eigenen Regeln. Ich lerne sie.",
+      "Menschen sind kompliziert. Auch hier. Vielleicht besonders hier.",
+      "Überleben ist eine Kunst. Ich werde zum Künstler.",
+      "Gut und Schlecht verschwimmen. Es gibt nur noch: Was funktioniert.",
+      "Die Vergangenheit verblasst. Die Gegenwart ist alles."
+    ],
+    "hoffnungsvoll": [
+      "Heute war ein guter Tag. Vielleicht kommt morgen ein besserer.",
+      "Die Menschen hier haben auch Geschichten. Und Träume.",
+      "Ich spüre etwas. Klein. Zerbrechlich. Ist das Hoffnung?",
+      "Vielleicht ist noch nicht alles verloren.",
+      "Ein Lächeln heute. Von einem Fremden. Das bedeutet etwas."
+    ],
+    "motiviert": [
+      "Ich kann das schaffen. Einen Tag nach dem anderen.",
+      "Jede Flasche ist ein Schritt. Kleine Schritte, aber Schritte.",
+      "Die Straße hat mich nicht besiegt. Wird sie nicht.",
+      "Ich bin noch Max Müller. IT-Experte. Vater. Mensch.",
+      "Aufgeben ist keine Option mehr."
+    ],
+    "entschlossen": [
+      "Heute beginnt der Aufstieg. Ich spüre es.",
+      "Ich habe den Boden berührt. Jetzt geht es nur noch hoch.",
+      "Meine Kinder werden wieder stolz auf mich sein. Ich schwöre es.",
+      "Die Vergangenheit ist Geschichte. Die Zukunft beginnt jetzt.",
+      "Ich bin bereit für den nächsten Schritt. Was auch immer er ist."
+    ]
+  },
+
+  "random_events_extended": {
+    "begegnungen": [
+      {
+        "titel": "Der Anzugträger",
+        "text": "Ein Mann im teuren Anzug eilt vorbei. Sein Handy klingelt. 'Ja, die Zahlen für Q3...' Du warst er. Er könnte du werden. Die Grenze ist dünner als man denkt.",
+        "hoffnung_änderung": -5
+      },
+      {
+        "titel": "Das Kind",
+        "text": "Ein kleines Mädchen zeigt auf dich. 'Mama, warum schläft der Mann da?' Die Mutter zieht sie schnell weg. 'Schau nicht hin, Liebling.' Unsichtbar und doch zu sichtbar.",
+        "hoffnung_änderung": -5
+      },
+      {
+        "titel": "Alte Bekannte",
+        "text": "Du siehst Marcus von weitem. Dein alter Teamlead. Er sieht dich auch. Ihr beide tut so, als wäre nichts. Manchmal ist Ignoranz eine Gnade.",
+        "hoffnung_änderung": -10
+      },
+      {
+        "titel": "Der Hund",
+        "text": "Ein Straßenhund kommt zu dir. Legt sich neben dich. Teilt deine Wärme. Tiere urteilen nicht. Sie fühlen nur. Du bist nicht allein.",
+        "hoffnung_änderung": 10
+      },
+      {
+        "titel": "Der Student",
+        "text": "Ein junger Student gibt dir seinen Kaffee. 'Ich hab schon zwei gehabt', lügt er freundlich. Die kleinen Lügen der Güte bedeuten mehr als große Wahrheiten.",
+        "hoffnung_änderung": 15
+      },
+      {
+        "titel": "Polizeikontrolle",
+        "text": "'Ausweis bitte.' Sie kontrollieren dich. Routine. Du bist verdächtig, einfach weil du existierst. 'Alles in Ordnung. Gehen Sie weiter.' Wohin?",
+        "hoffnung_änderung": -8
+      },
+      {
+        "titel": "Das Paar",
+        "text": "Ein junges Paar streitet. 'Du verstehst mich nicht!' 'Du hörst mir nie zu!' Triviale Probleme aus einer anderen Welt. Du würdest alles geben für ihre Probleme.",
+        "hoffnung_änderung": -5
+      }
+    ],
+    "erinnerungen": [
+      {
+        "titel": "Sophies Geburtstag",
+        "text": "Heute wäre... ist... Sophies Geburtstag. 13. Ein Teenager jetzt. Du erinnerst dich an ihre ersten Schritte. Ihr erstes Wort: Papa. Tränen mischen sich mit Regen.",
+        "hoffnung_änderung": -15
+      },
+      {
+        "titel": "Der Hochzeitstag",
+        "text": "Vor 15 Jahren hast du Anna geheiratet. 'In guten wie in schlechten Zeiten.' Sie hat es versucht. Länger als die meisten. Du kannst ihr nicht böse sein.",
+        "hoffnung_änderung": -10
+      },
+      {
+        "titel": "Der erste Arbeitstag",
+        "text": "Erster Tag bei TechVision. Du warst so stolz. So voller Hoffnung. Der Weg nach oben schien endlos. Der Weg nach unten war kürzer.",
+        "hoffnung_änderung": -8
+      },
+      {
+        "titel": "Das letzte Weihnachten",
+        "text": "Letztes Weihnachten. Du warst da, aber nicht wirklich. Zu gestresst. Zu abwesend. Leon weinte, als du das Abendessen verpasstest. 'Papa kommt gleich', log Anna. Du kamst nie.",
+        "hoffnung_änderung": -12
+      },
+      {
+        "titel": "Die Kündigung",
+        "text": "'Es tut uns leid, Max.' Keine Entschuldigung macht es besser. 'Du warst ein guter Mitarbeiter, aber...' Aber. Das Wort, das Leben zerstört.",
+        "hoffnung_änderung": -10
+      }
+    ],
+    "gesellschaft": [
+      {
+        "titel": "Die Demonstration",
+        "text": "Eine Demo zieht vorbei. 'Bezahlbarer Wohnraum für alle!' rufen sie. Edle Worte. Ob sie bleiben, wenn die Demo vorbei ist?",
+        "hoffnung_änderung": 0
+      },
+      {
+        "titel": "Wahlplakate",
+        "text": "'Wir kümmern uns um die Schwachen!' steht auf dem Plakat. Der Politiker lächelt perfekt. Du bist einer der 'Schwachen'. Wo ist die Hilfe?",
+        "hoffnung_änderung": -5
+      },
+      {
+        "titel": "Zeitungsartikel",
+        "text": "Jemand hat eine Zeitung liegen lassen. 'Obdachlosigkeit auf Rekordhoch.' Du bist eine Statistik. Eine Zahl in einem Artikel. Keine Person.",
+        "hoffnung_änderung": -8
+      }
+    ]
+  },
+
+  "questlines": {
+    "weg_nach_hause": {
+      "name": "Der Weg nach Hause",
+      "beschreibung": "Finde einen Weg zurück zu deiner Familie",
+      "schritte": [
+        {
+          "id": 1,
+          "aufgabe": "Sammle 100€",
+          "belohnung": "Hoffnung +10"
+        },
+        {
+          "id": 2,
+          "aufgabe": "Kaufe anständige Kleidung",
+          "belohnung": "Würde +15"
+        },
+        {
+          "id": 3,
+          "aufgabe": "Kontaktiere Sarah wegen eines Jobs",
+          "belohnung": "Job-Interview"
+        },
+        {
+          "id": 4,
+          "aufgabe": "Bestehe das Interview",
+          "belohnung": "Zugang zu 'Redemption' Ending"
+        }
+      ]
+    },
+    "strassen_engel": {
+      "name": "Engel der Straße",
+      "beschreibung": "Hilf anderen Obdachlosen",
+      "schritte": [
+        {
+          "id": 1,
+          "aufgabe": "Hilf Jonas durch seinen ersten Winter",
+          "belohnung": "Moral +15, Hoffnung +10"
+        },
+        {
+          "id": 2,
+          "aufgabe": "Überzeuge Thomas, nüchtern zu bleiben",
+          "belohnung": "Moral +20"
+        },
+        {
+          "id": 3,
+          "aufgabe": "Rette 5 Menschen vor Klaus",
+          "belohnung": "Reputation auf der Straße"
+        },
+        {
+          "id": 4,
+          "aufgabe": "Arbeite mit Pastor Michael zusammen",
+          "belohnung": "Zugang zu 'Street Helper' Ending"
+        }
+      ]
+    },
+    "innerer_frieden": {
+      "name": "Innerer Frieden",
+      "beschreibung": "Finde Frieden mit deiner Vergangenheit",
+      "schritte": [
+        {
+          "id": 1,
+          "aufgabe": "Schreibe Sophie zurück",
+          "belohnung": "Hoffnung +15"
+        },
+        {
+          "id": 2,
+          "aufgabe": "Vergib dir selbst",
+          "belohnung": "Würde +20"
+        },
+        {
+          "id": 3,
+          "aufgabe": "Akzeptiere die Vergangenheit",
+          "belohnung": "Innerer Frieden"
+        },
+        {
+          "id": 4,
+          "aufgabe": "Blicke nach vorn",
+          "belohnung": "Zugang zu 'New Beginning' Ending"
+        }
+      ]
+    }
+  },
+
+  "achievements": {
+    "erste_schritte": {
+      "name": "Erste Schritte",
+      "beschreibung": "Sammle deine ersten 10 Flaschen",
+      "belohnung": "Hoffnung +5"
+    },
+    "überlebender": {
+      "name": "Überlebender",
+      "beschreibung": "Überlebe 30 Tage",
+      "belohnung": "Würde +10"
+    },
+    "guter_samariter": {
+      "name": "Guter Samariter",
+      "beschreibung": "Hilf 5 anderen Menschen",
+      "belohnung": "Moral +25"
+    },
+    "familienbande": {
+      "name": "Familienbande",
+      "beschreibung": "Wiederverbindung mit der Familie",
+      "belohnung": "Hoffnung +50"
+    },
+    "neuanfang": {
+      "name": "Neuanfang",
+      "beschreibung": "Finde einen Job",
+      "belohnung": "Zugang zu guten Endings"
+    },
+    "unzerstörbar": {
+      "name": "Unzerstörbar",
+      "beschreibung": "Behalte Hoffnung über 80",
+      "belohnung": "Alle Wege werden möglich"
+    },
+    "gefallener_engel": {
+      "name": "Gefallener Engel",
+      "beschreibung": "Sinke in Alkoholismus",
+      "belohnung": "Zugang zu 'Lost' Ending"
+    },
+    "held": {
+      "name": "Held",
+      "beschreibung": "Rette ein Leben unter Gefahr",
+      "belohnung": "Zugang zu 'Sacrifice' Ending"
+    }
+  },
+
+  "location_descriptions": {
+    "park": {
+      "name": "Stadtpark",
+      "beschreibung": "Deine 'Stammbank'. Unter einer großen Eiche. Im Sommer kühl, im Winter brutal. Aber es ist deins.",
+      "erinnerungen": "Hier hast du Sophie und Leon spielen gesehen. Vor einem Leben."
+    },
+    "bahnhof": {
+      "name": "Hauptbahnhof",
+      "beschreibung": "Menschen kommen und gehen. Niemand bleibt. Wie das Leben. Gute Sammelstelle, besonders Donnerstags.",
+      "gefahr": "Sicherheitsdienst kontrolliert oft. Klaus ist manchmal hier."
+    },
+    "suppenküche": {
+      "name": "Gemeinde-Suppenküche",
+      "beschreibung": "Pastor Michaels Reich. Warmes Essen. Warme Herzen. Keine Urteile.",
+      "öffnungszeiten": "Täglich 18-20 Uhr"
+    },
+    "alte_firma": {
+      "name": "TechVision Solutions",
+      "beschreibung": "Dein altes Leben hinter Glas. So nah. So unerreichbar.",
+      "emotion": "Schmerz. Nostalgie. Scham."
+    },
+    "brücke": {
+      "name": "Unterführung Ost",
+      "beschreibung": "Schutz vor Regen. Aber dunkel. Gefährlich nachts. Hier leben die Vergessenen.",
+      "bewohner": "Jonas, manchmal Thomas"
+    },
+    "einkaufszentrum": {
+      "name": "City-Center",
+      "beschreibung": "Konsum. Überfluss. Du bist ein Geist zwischen den Lebenden.",
+      "sammelpotential": "Hoch - viele weggeworfene Flaschen"
+    }
+  },
+
+  "weather_effects": {
+    "regen": {
+      "beschreibung": "Der Regen durchnässt alles. Du frierst bis auf die Knochen.",
+      "gesundheit": -5,
+      "stimmung": "Die Stadt weint mit mir."
+    },
+    "sonne": {
+      "beschreibung": "Die Sonne wärmt. Für einen Moment ist alles okay.",
+      "gesundheit": 5,
+      "stimmung": "Vielleicht ist Hoffnung mehr als eine Lüge."
+    },
+    "winter": {
+      "beschreibung": "Die Kälte tötet. Langsam. Gnadenlos.",
+      "gesundheit": -15,
+      "gefahr": "Erfrierung möglich"
+    },
+    "frühling": {
+      "beschreibung": "Die Welt erwacht. Neue Anfänge überall. Vielleicht auch für dich?",
+      "hoffnung": 10,
+      "stimmung": "Neuanfänge sind möglich."
+    }
+  },
+
+  "moral_choices_examples": {
+    "teilen_oder_behalten": {
+      "situation": "Du hast extra Essen. Ein anderer Obdachloser ist hungrig.",
+      "optionen": {
+        "teilen": {"moral": 15, "hoffnung": 10, "text": "Geteiltes Leid ist halbes Leid. Geteilte Hoffnung ist doppelte Hoffnung."},
+        "behalten": {"moral": -10, "würde": -5, "text": "Überleben kennt keine Moral. Nur Hunger."}
+      }
+    },
+    "wahrheit_oder_lüge": {
+      "situation": "Sophie fragt in ihrem Brief: 'Geht es dir besser, Papa?'",
+      "optionen": {
+        "wahrheit": {"moral": 20, "hoffnung": 15, "text": "Die Wahrheit schmerzt. Aber Lügen schmerzen länger."},
+        "lüge": {"moral": -5, "hoffnung": 5, "text": "Manchmal ist eine freundliche Lüge besser als eine grausame Wahrheit."}
+      }
+    },
+    "helfen_oder_ignorieren": {
+      "situation": "Ein anderer Obdachloser wird von Jugendlichen schikaniert.",
+      "optionen": {
+        "helfen": {"moral": 25, "würde": 10, "gefahr": "Gewalt", "text": "Wegschauen macht dich zum Komplizen."},
+        "ignorieren": {"moral": -15, "würde": -20, "text": "Nicht dein Problem. Du hast genug eigene."},
+        "polizei_rufen": {"moral": 10, "text": "Der sichere Weg. Nicht der mutige."}
+      }
+    }
+  },
+
+  "tips_and_wisdom": {
+    "thomas": [
+      "Die erste Regel der Straße: Vertraue niemandem. Die zweite: Finde jemanden, dem du vertrauen kannst.",
+      "Stolz ist ein Luxus. Wir können ihn uns nicht leisten.",
+      "Der Unterschied zwischen uns und ihnen? Ein Gehaltsscheck. Manchmal weniger.",
+      "Vergiss nie: Du bist noch ein Mensch. Lass sie dir das nicht nehmen.",
+      "Alkohol löscht Erinnerungen aus. Aber auch Hoffnung. Wähle weise."
+    ],
+    "maria": [
+      "Würde beginnt mit kleinen Dingen. Einer sauberen Zahnbürste. Frischen Socken.",
+      "Mein Sohn hat es geschafft. Du kannst es auch.",
+      "Hilfe anzunehmen ist keine Schwäche. Es ist Stärke.",
+      "Jeder Tag, den du überlebst, ist ein Sieg.",
+      "Hoffnung stirbt zuletzt. Manchmal lebt sie auch zuerst."
+    ],
+    "pastor_michael": [
+      "Gott liebt alle seine Kinder. Auch die verlorenen. Besonders die verlorenen.",
+      "Du bist mehr als deine Umstände.",
+      "Vergebung beginnt mit dir selbst.",
+      "Jeder Mensch hat einen Funken Göttlichkeit. Auch du.",
+      "Die dunkelste Stunde ist vor der Morgendämmerung."
+    ],
+    "lena": [
+      "Der erste Schritt ist der schwerste. Aber er ist möglich.",
+      "Ich kenne deinen Namen. Deine Geschichte. Du bist nicht vergessen.",
+      "Bürokratie ist frustrierend. Aber sie ist der Weg zurück.",
+      "Rückfälle passieren. Sie bedeuten nicht, dass du gescheitert bist.",
+      "Du bist nicht allein in diesem Kampf."
+    ]
+  },
+
+  "meta": {
+    "autor_notiz": "Diese Geschichte ist allen gewidmet, die auf der Straße leben. Ihr seid nicht unsichtbar. Eure Geschichten zählen.",
+    "trigger_warnung": "Dieses Spiel behandelt schwere Themen: Obdachlosigkeit, Depression, Substanzmissbrauch, Familienverlust. Spiele verantwortungsbewusst.",
+    "hilfe_ressourcen": {
+      "deutschland": [
+        "Telefonseelsorge: 0800 111 0 111",
+        "Kältebus (Winter): Lokal unterschiedlich",
+        "Bahnhofsmission: An allen größeren Bahnhöfen",
+        "Caritas, Diakonie: Bundesweite Hilfsorganisationen"
+      ]
+    },
+    "ziel": "Dieses Spiel soll Empathie wecken, nicht glorifizieren. Obdachlosigkeit ist real, hart und vermeidbar. Zusammen können wir etwas ändern."
+  }
+}
